@@ -2,7 +2,7 @@
 version: "3.6"
 services:
   ministack:
-    image: ministackorg/ministack:1.6.0@sha256:002b85c32d9a2ef07d3ee647c04268efdf38dd8967cba6c93d64d78a81de22d5
+    image: ministackorg/ministack:1.6.4@sha256:ed707ef229b63c780398228f8bd60d1c3fd537fdfc9aefbe69b515605abd4779
     ports:
       - "4566:4566"
     healthcheck:
